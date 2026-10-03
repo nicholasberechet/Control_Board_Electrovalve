@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "Control_Board_Electrovalve") (type "KiCad") (uri "/home/nico/Documents/Control_Board_Electrovalve") (options "") (descr ""))
+)
