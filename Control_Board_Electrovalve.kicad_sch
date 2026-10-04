@@ -1603,7 +1603,7 @@
 	)
 	(symbol
 		(lib_id "Control_Board_Electrovalve:WSD7040AF")
-		(at 125.73 43.18 0)
+		(at 121.92 46.99 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1614,7 +1614,7 @@
 		(fields_autoplaced yes)
 		(uuid "1fda4f5b-93d7-41fc-b077-8441ca1df30c")
 		(property "Reference" "U1"
-			(at 127.8733 27.94 0)
+			(at 124.0633 31.75 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1625,7 +1625,7 @@
 			)
 		)
 		(property "Value" ""
-			(at 125.73 43.18 0)
+			(at 121.92 46.99 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1634,8 +1634,8 @@
 				)
 			)
 		)
-		(property "Footprint" ""
-			(at 125.73 43.18 0)
+		(property "Footprint" "Control_Board_Electrovalve:Untitled"
+			(at 121.92 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1646,7 +1646,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 125.73 43.18 0)
+			(at 121.92 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1657,7 +1657,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 125.73 43.18 0)
+			(at 121.92 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
