@@ -8205,6 +8205,26 @@
 		)
 		(uuid "0e7b053c-b442-4bc7-ac85-2b6812d0c50b")
 	)
+	(label "ST2_FET1"
+		(at 464.82 36.83 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "0fb785ed-2f3e-4754-a5e3-3241811606a2")
+	)
+	(label "ST1_FET1"
+		(at 449.58 44.45 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "117b378d-2625-4ede-8791-144aebc650ca")
+	)
 	(label "THERMO_SO"
 		(at 323.85 106.68 180)
 		(effects
@@ -8215,6 +8235,16 @@
 		)
 		(uuid "11c21509-e0e6-47a5-a0f7-4afb9d061750")
 	)
+	(label "ST1_FET3"
+		(at 147.32 255.27 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "183e6747-97f4-4234-87c6-485d16e16c59")
+	)
 	(label "CANH"
 		(at 297.18 101.6 0)
 		(effects
@@ -8224,6 +8254,26 @@
 			(justify left bottom)
 		)
 		(uuid "231b50f5-6d4f-4b2b-9a55-cbf26750ead8")
+	)
+	(label "ST2_FET4"
+		(at 466.09 184.15 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "248064e2-22ca-493e-9f66-f88e6315c382")
+	)
+	(label "ST1_FET3"
+		(at 450.85 143.51 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "2862a2a3-d6e6-4411-a9f4-7356616a11aa")
 	)
 	(label "SWCLK"
 		(at 261.62 29.21 180)
@@ -8254,6 +8304,16 @@
 			(justify left bottom)
 		)
 		(uuid "381344c3-2eb1-4bb0-8f53-5f280457c75c")
+	)
+	(label "ST1_FET2"
+		(at 147.32 248.92 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "39786dc6-39ab-460b-b661-56ce481e9a99")
 	)
 	(label "Thermo_-"
 		(at 193.04 53.34 180)
@@ -8325,6 +8385,16 @@
 		)
 		(uuid "62bdd7d4-9c6a-49d6-832e-cc7788345f14")
 	)
+	(label "ST2_FET2"
+		(at 147.32 251.46 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "63c55eee-18cb-458e-91da-7f010dc9a88a")
+	)
 	(label "OUT2_IN2"
 		(at 147.32 226.06 0)
 		(effects
@@ -8364,6 +8434,16 @@
 			(justify right bottom)
 		)
 		(uuid "6f3604c9-ae56-4064-b9a0-f0dca0c8ad11")
+	)
+	(label "ST1_FET4"
+		(at 450.85 191.77 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "6fcd659b-4066-47b9-af88-ed25c0f80814")
 	)
 	(label "OUT2_IN2"
 		(at 482.6 99.06 180)
@@ -8415,6 +8495,16 @@
 		)
 		(uuid "88ca652f-042f-44b7-b384-a396a006b1e2")
 	)
+	(label "ST2_FET2"
+		(at 464.82 88.9 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "8ae13e64-21ec-4ffa-a57e-177116d76255")
+	)
 	(label "THERMO_SO"
 		(at 147.32 205.74 0)
 		(effects
@@ -8444,6 +8534,16 @@
 			(justify left bottom)
 		)
 		(uuid "97fc45ef-8941-46e2-ac65-8d97c3fc8b75")
+	)
+	(label "ST2_FET1"
+		(at 147.32 245.11 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "9c98a03c-c52e-48de-89ef-de0cae7cc836")
 	)
 	(label "CANFD_RX"
 		(at 255.27 104.14 180)
@@ -8485,6 +8585,26 @@
 		)
 		(uuid "ab49d6e6-9729-42f0-baf9-1bcb1509d154")
 	)
+	(label "ST2_FET4"
+		(at 147.32 264.16 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "ad72028b-eab5-4e34-9542-266133b7d51b")
+	)
+	(label "ST1_FET2"
+		(at 449.58 96.52 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "b55eea10-f2a1-4aa2-b6db-b3541c4ff194")
+	)
 	(label "CANH"
 		(at 193.04 30.48 180)
 		(effects
@@ -8494,6 +8614,16 @@
 			(justify right bottom)
 		)
 		(uuid "b8885dbd-a7d2-4fc2-910a-ba97776c0d75")
+	)
+	(label "ST1_FET4"
+		(at 147.32 261.62 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "b92dd62c-bd06-4792-afc1-121a72a0b14b")
 	)
 	(label "Thermo_+"
 		(at 193.04 50.8 180)
@@ -8555,6 +8685,26 @@
 		)
 		(uuid "e6e98002-b0d4-4250-b6ae-518732a1740e")
 	)
+	(label "ST2_FET3"
+		(at 466.09 135.89 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "eb3482d0-635b-48cf-be08-d376014b0a2f")
+	)
+	(label "ST1_FET1"
+		(at 147.32 242.57 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "ee635bb2-44db-41e4-9926-953592b3b1a8")
+	)
 	(label "CANFD_TX"
 		(at 255.27 101.6 180)
 		(effects
@@ -8574,6 +8724,16 @@
 			(justify left bottom)
 		)
 		(uuid "fc563cd7-bfa0-4641-9fe7-e732fb466c17")
+	)
+	(label "ST2_FET3"
+		(at 147.32 257.81 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "ff762bac-f613-4e6d-b0f5-2834f3c0b01d")
 	)
 	(symbol
 		(lib_id "Device:R")
